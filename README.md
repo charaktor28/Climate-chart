@@ -1,6 +1,6 @@
 # График температуры
 
-[Открыть график]([https://charaktor28.github.io/climate-chart/](https://charaktor28.github.io/Climate-chart/))
+[Открыть график]([https://charaktor28.github.io/climate-chart/])
 
 ## Задание
 
